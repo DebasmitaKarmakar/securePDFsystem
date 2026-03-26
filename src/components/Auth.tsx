@@ -43,7 +43,7 @@ export function Auth({ onAuthSuccess }: AuthProps) {
           <div className="inline-flex items-center justify-center w-16 h-16 rounded-full bg-white/5 border border-white/10 mb-4">
             <Shield className="w-8 h-8 text-white" />
           </div>
-          <h1 className="text-4xl font-bold tracking-tighter mb-2">SANJIB</h1>
+          <h1 className="text-4xl font-bold tracking-tighter mb-2">SECURElens</h1>
           <p className="text-white/50 text-sm italic serif">Secure Document Platform</p>
         </div>
 

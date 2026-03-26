@@ -383,7 +383,7 @@ export default function App() {
           <div className="w-10 h-10 bg-white flex items-center justify-center rounded-xl">
             <ShieldCheck className="w-6 h-6 text-black" />
           </div>
-          <span className="text-2xl font-bold tracking-tighter">SANJIB</span>
+          <span className="text-2xl font-bold tracking-tighter">SECURElens</span>
         </div>
         <div className="flex items-center gap-4">
           <button 
@@ -493,7 +493,7 @@ export default function App() {
 
         {/* Documents List */}
         <div className="space-y-4">
-          <div className="grid grid-cols-12 px-6 py-2 text-xs uppercase tracking-widest font-bold text-white/20 hidden md:grid">
+          <div className="grid grid-cols-12 px-6 py-2 text-xs uppercase tracking-widest font-bold text-white/20 md:grid">
             <div className="col-span-6">Document Name</div>
             <div className="col-span-2">Size</div>
             <div className="col-span-2">Date</div>
@@ -528,7 +528,7 @@ export default function App() {
                         <FileText className="w-6 h-6" />
                       </div>
                       <div>
-                        <h3 className="font-bold tracking-tight text-lg truncate max-w-[200px] md:max-w-md">{doc.file_name}</h3>
+                        <h3 className="font-bold tracking-tight text-lg truncate max-w-200px md:max-w-md">{doc.file_name}</h3>
                         <div className="flex items-center gap-2 mt-1">
                           <span className="text-[10px] uppercase tracking-widest font-bold text-white/20 bg-white/5 px-2 py-0.5 rounded">SECURE</span>
                           {doc.password_hash && <Lock className="w-3 h-3 text-white/20" />}
@@ -592,7 +592,7 @@ export default function App() {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
-            className="fixed inset-0 z-[100] flex items-center justify-center bg-black/90 backdrop-blur-md p-6"
+            className="fixed inset-0 z-100 flex items-center justify-center bg-black/90 backdrop-blur-md p-6"
           >
             <div className="w-full max-w-lg bg-[#141414] border border-white/10 rounded-3xl p-8 space-y-8 shadow-2xl">
               <div className="text-center space-y-2">
@@ -655,7 +655,7 @@ export default function App() {
 
       <footer className="py-12 border-t border-white/10 text-center">
         <p className="text-[10px] uppercase tracking-[0.3em] font-bold text-white/20">
-          SANJIB SECURE DOCUMENT PLATFORM &copy; 2026
+          SECURElens SECURE DOCUMENT PLATFORM &copy; 2026
         </p>
       </footer>
     </div>

@@ -217,7 +217,7 @@ export function SecureViewer({ fileUrl, fileName, passwordHash, onClose }: Secur
               </div>
               <div className="space-y-2">
                 <h2 className="text-3xl font-bold tracking-tighter">PASSWORD REQUIRED</h2>
-                <p className="text-white/40 text-sm italic serif">This document is protected by SANJIB encryption.</p>
+                <p className="text-white/40 text-sm italic serif">This document is protected by SECURElens' encryption.</p>
               </div>
               
               <div className="space-y-4">
