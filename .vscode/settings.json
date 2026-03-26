@@ -1,0 +1,19 @@
+{
+  "deno.enable": false,
+  "deno.enablePaths": ["supabase/functions"],
+  "deno.unstable": ["kv"],
+  "[typescript]": {
+    "editor.defaultFormatter": "denoland.vscode-deno"
+  },
+  "typescript.tsdk": "node_modules/typescript/lib",
+  "files.associations": {
+    "pooler-url": "plaintext",
+    "cli-latest": "plaintext",
+    "gotrue-version": "plaintext",
+    "postgres-version": "plaintext",
+    "project-ref": "plaintext",
+    "rest-version": "plaintext",
+    "storage-migration": "plaintext",
+    "storage-version": "plaintext"
+  }
+}
